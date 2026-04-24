@@ -60,6 +60,36 @@ uri = "file://artifacts/educacao-em-rede/src/assets/env-2.png"
 type = "image"
 title = "Students working in groups"
 
+[[generated]]
+id = "3BK-ya6H1fmMK4gvWpQsh"
+uri = "file://artifacts/educacao-em-rede/src/assets/faq-student.png"
+type = "image"
+title = "Student for FAQ section"
+
+[[generated]]
+id = "4Zckb30_qaK5BzfSJqMs5"
+uri = "file://artifacts/educacao-em-rede/src/assets/news-1.png"
+type = "image"
+title = "News Productivity"
+
+[[generated]]
+id = "wH5B7fapsYLuo4iFiF65u"
+uri = "file://artifacts/educacao-em-rede/src/assets/news-2.png"
+type = "image"
+title = "News Partnership"
+
+[[generated]]
+id = "40iHH9q_-Iu50A3XjjeuF"
+uri = "file://artifacts/educacao-em-rede/src/assets/news-3.png"
+type = "image"
+title = "News Jobs"
+
+[[generated]]
+id = "EEvcxwn7LEiwyuP38rJ19"
+uri = "file://artifacts/educacao-em-rede/src/assets/cta-group.png"
+type = "image"
+title = "Final CTA Group"
+
 [[outputs]]
 id = "sQaARz4e6ZZssxt270U_c"
 uri = "file://artifacts/educacao-em-rede/src/assets/testimonial-1.png"
