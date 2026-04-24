@@ -90,6 +90,42 @@ uri = "file://artifacts/educacao-em-rede/src/assets/cta-group.png"
 type = "image"
 title = "Final CTA Group"
 
+[[generated]]
+id = "g3yWO23rGreKHHfStx76l"
+uri = "file://artifacts/educacao-em-rede/src/assets/classroom.png"
+type = "image"
+title = "Brazilian classroom"
+
+[[generated]]
+id = "AGwB9mdSyajqUbhTb5zfr"
+uri = "file://artifacts/educacao-em-rede/src/assets/computer-lab.png"
+type = "image"
+title = "Brazilian computer lab"
+
+[[generated]]
+id = "6WPZ0oj2B-0l26XSujF-F"
+uri = "file://artifacts/educacao-em-rede/src/assets/collab-space.png"
+type = "image"
+title = "Brazilian collab space"
+
+[[generated]]
+id = "obBT2UtHFYa4QyGeZf3XP"
+uri = "file://artifacts/educacao-em-rede/src/assets/library.png"
+type = "image"
+title = "Brazilian library"
+
+[[generated]]
+id = "st6yanzxsNGtmi5oln3FI"
+uri = "file://artifacts/educacao-em-rede/src/assets/highlight.png"
+type = "image"
+title = "Brazilian education environment"
+
+[[generated]]
+id = "6jh6Rr7hO-JFiY31hFGTp"
+uri = "file://artifacts/educacao-em-rede/src/assets/cta-image.png"
+type = "image"
+title = "Happy Brazilian young adults"
+
 [[outputs]]
 id = "sQaARz4e6ZZssxt270U_c"
 uri = "file://artifacts/educacao-em-rede/src/assets/testimonial-1.png"
