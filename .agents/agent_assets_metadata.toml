@@ -1,0 +1,115 @@
+uploads = []
+
+[[generated]]
+id = "bOtjS3KCuyObRJVLnkFvq"
+uri = "file://artifacts/educacao-em-rede/src/assets/hero.png"
+type = "image"
+title = "Hero image diverse Brazilian adults"
+
+[[generated]]
+id = "nHTHcBR4VpQJSWC984IJ0"
+uri = "file://artifacts/educacao-em-rede/src/assets/institutional.png"
+type = "image"
+title = "Mentor and student collaboration"
+
+[[generated]]
+id = "bkeE_qFS1ICbQDPXIlAfm"
+uri = "file://artifacts/educacao-em-rede/src/assets/program-1.png"
+type = "image"
+title = "Professional training program"
+
+[[generated]]
+id = "3MP1N9IxoLj2zPEpaA4P6"
+uri = "file://artifacts/educacao-em-rede/src/assets/program-2.png"
+type = "image"
+title = "Practical capability program"
+
+[[generated]]
+id = "apOpk_qqBYCWfcoasinB1"
+uri = "file://artifacts/educacao-em-rede/src/assets/program-3.png"
+type = "image"
+title = "Digital development program"
+
+[[generated]]
+id = "4ijNi4AxWvt4r5-fp9Cvj"
+uri = "file://artifacts/educacao-em-rede/src/assets/program-4.png"
+type = "image"
+title = "Market preparation program"
+
+[[generated]]
+id = "RvAxVNRpjRxyrYDWrcqHg"
+uri = "file://artifacts/educacao-em-rede/src/assets/program-5.png"
+type = "image"
+title = "Career languages program"
+
+[[generated]]
+id = "ZPlO30y1KIVNmskiFIfDo"
+uri = "file://artifacts/educacao-em-rede/src/assets/program-6.png"
+type = "image"
+title = "Entrepreneurship program"
+
+[[generated]]
+id = "VJyAddwNDd6UCL9GZNj0y"
+uri = "file://artifacts/educacao-em-rede/src/assets/env-1.png"
+type = "image"
+title = "Modern classroom environment"
+
+[[generated]]
+id = "0Qxx0ycCNEL0JarFURAi4"
+uri = "file://artifacts/educacao-em-rede/src/assets/env-2.png"
+type = "image"
+title = "Students working in groups"
+
+[[outputs]]
+id = "sQaARz4e6ZZssxt270U_c"
+uri = "file://artifacts/educacao-em-rede/src/assets/testimonial-1.png"
+type = "image"
+title = "Professional Brazilian woman portrait, business casual, neutral background"
+
+[[outputs]]
+id = "XcaIXXRQghWzYKwb-EAGD"
+uri = "file://artifacts/educacao-em-rede/src/assets/testimonial-2.png"
+type = "image"
+title = "Professional Brazilian man portrait, business casual, neutral background"
+
+[[outputs]]
+id = "lMu21ilBSePGcDxqayPIB"
+uri = "file://artifacts/educacao-em-rede/src/assets/testimonial-3.png"
+type = "image"
+title = "Young professional Brazilian woman portrait, business casual, neutral background"
+
+[[outputs]]
+id = "N36MrLS7tQ-V5WoyyJWGn"
+uri = "file://artifacts/educacao-em-rede/src/assets/gallery-1.png"
+type = "image"
+title = "Adult student taking notes during a lecture"
+
+[[outputs]]
+id = "_y6D1iMPE6kKnES5ebq6h"
+uri = "file://artifacts/educacao-em-rede/src/assets/gallery-2.png"
+type = "image"
+title = "Group of adults collaborating over a laptop in a modern classroom"
+
+[[outputs]]
+id = "xN1Qfh6YBg0fi2snd8vxJ"
+uri = "file://artifacts/educacao-em-rede/src/assets/gallery-3.png"
+type = "image"
+title = "Mentor explaining at a whiteboard to adult students"
+
+[[outputs]]
+id = "vvXLjAvlXdNBukQvzSlI3"
+uri = "file://artifacts/educacao-em-rede/src/assets/gallery-4.png"
+type = "image"
+title = "Close up of hands typing on a laptop in a workspace"
+
+[[outputs]]
+id = "rin3igLrnc29WEaed8_Uv"
+uri = "file://artifacts/educacao-em-rede/src/assets/gallery-5.png"
+type = "image"
+title = "Two professionals having a discussion in a bright learning center"
+
+[[outputs]]
+id = "-WrR_KV8L35tQHBhsJn_W"
+uri = "file://artifacts/educacao-em-rede/src/assets/gallery-6.png"
+type = "image"
+title = "Adult students celebrating or clapping in a seminar room"

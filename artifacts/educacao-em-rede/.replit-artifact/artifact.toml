@@ -1,0 +1,31 @@
+kind = "web"
+previewPath = "/"
+title = "Educação em Rede"
+version = "1.0.0"
+id = "artifacts/educacao-em-rede"
+router = "path"
+
+[[integratedSkills]]
+name = "react-vite"
+version = "1.0.0"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 21519
+
+[services.development]
+run = "pnpm --filter @workspace/educacao-em-rede run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/educacao-em-rede", "run", "build" ]
+publicDir = "artifacts/educacao-em-rede/dist/public"
+serve = "static"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "21519"
+BASE_PATH = "/"

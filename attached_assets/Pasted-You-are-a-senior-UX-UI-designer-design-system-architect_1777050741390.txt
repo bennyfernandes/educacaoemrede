@@ -1,0 +1,302 @@
+You are a senior UX/UI designer, design system architect, and conversion copywriter.
+
+Your task is to create a complete design system and a full landing page UI + content for an educational institute called:
+
+"Educação em Rede"
+
+This institute focuses on professional development and acts as a bridge between people and real opportunities.
+
+---
+
+# 🎯 CORE POSITIONING
+
+The institute is NOT a university.
+
+It is a structured educational institute that:
+
+* guides users
+* provides support
+* prepares people for real-world opportunities
+
+Tone:
+
+* professional
+* accessible
+* human
+* trustworthy
+
+---
+
+# 🎨 VISUAL DIRECTION (INSPIRED BY MODERN UNIVERSITY LANDING)
+
+Use a modern, high-end university-style layout similar to premium education websites.
+
+Key characteristics:
+
+* Large hero section with strong headline + image
+* Clean sections with alternating backgrounds
+* Card-based layouts (Bento style)
+* Rounded UI elements (modern feel)
+* Soft shadows and depth
+* Visual hierarchy with spacing and typography
+
+Style mix:
+
+* Minimalism (base)
+* Bento Grid (structure)
+* Light modern gradients (very subtle, optional)
+* Clean institutional aesthetic
+
+---
+
+# 🎨 COLOR SYSTEM (ADAPTED FROM LOGO)
+
+Use a controlled palette derived from the brand:
+
+Primary Blue: #2563EB
+Secondary Green: #22C55E
+Accent Orange: #F97316
+
+Support colors:
+Light Blue / Soft Gradient tones (very subtle use)
+White: #FFFFFF
+Dark Gray: #1F2937
+Light Gray: #F3F4F6
+
+Rules:
+
+* Keep interface mostly white
+* Use colors strategically (not everywhere)
+* Accent color only for CTA
+* Avoid visual overload
+
+---
+
+# 🔤 TYPOGRAPHY
+
+Headings:
+
+* Poppins / Inter / General Sans
+* Bold and modern
+
+Body:
+
+* Inter / Open Sans
+* Highly readable
+
+---
+
+# ⚙️ MOTION & INTERACTION SYSTEM
+
+Microinteractions:
+
+* hover = slight lift (translateY -2px)
+* click = press effect (scale 0.97)
+
+Transitions:
+
+* 150–250ms
+* ease-out
+
+Scroll animations:
+
+* fade-in + upward movement (10–20px)
+* staggered appearance in grids
+
+Cards:
+
+* hover = slight scale (1.02) + shadow increase
+
+Buttons:
+
+* hover = darker tone or lift
+* active = press
+
+NO heavy animations
+NO distractions
+
+---
+
+# 📐 PAGE STRUCTURE (INSPIRED BY PROVIDED LAYOUT)
+
+---
+
+## 1. HEADER
+
+* Logo (Educação em Rede)
+* Navigation: Início, Instituto, Programas, Contato
+* CTA button (highlighted)
+
+---
+
+## 2. HERO SECTION
+
+Large section with background image (education / people learning)
+
+Headline:
+"Conectando você às oportunidades através da educação"
+
+Subheadline:
+"Formação prática com acompanhamento completo para quem quer evoluir profissionalmente."
+
+CTA:
+"Conhecer programas"
+"Falar com um consultor"
+
+Visual:
+
+* floating elements or cards (subtle)
+* soft gradients allowed
+
+---
+
+## 3. INSTITUTIONAL BLOCK (IMAGE + TEXT)
+
+Layout:
+
+* Left: strong text
+* Right: image or collage
+
+Headline:
+"Um instituto comprometido com o seu desenvolvimento"
+
+Text:
+Explain the bridge concept (education → opportunity)
+
+Include bullet points:
+
+* aprendizado acessível
+* suporte contínuo
+* foco no mercado
+
+---
+
+## 4. PROGRAMS SECTION (CARD GRID)
+
+Grid of cards (like university programs)
+
+Each card includes:
+
+* image
+* title
+* short description
+* CTA
+
+Examples:
+
+* Formação profissional
+* Capacitação prática
+* Desenvolvimento digital
+* Preparação para o mercado
+
+---
+
+## 5. EVENTS / ACTIVITIES (OPTIONAL BUT MODERN TOUCH)
+
+Horizontal scroll or grid:
+
+* workshops
+* aulas
+* encontros
+
+Adds realism and dynamic feel
+
+---
+
+## 6. WHY CHOOSE US (ICON GRID)
+
+4–6 cards:
+
+* suporte humanizado
+* metodologia simples
+* flexibilidade
+* foco em resultados
+
+---
+
+## 7. EXPERIENCE / ENVIRONMENT SECTION
+
+Visual storytelling section:
+
+* images
+* environment
+* people learning
+
+Headline:
+"Uma experiência de aprendizado prática e acessível"
+
+---
+
+## 8. TESTIMONIALS
+
+Cards with:
+
+* photo
+* quote
+* name
+
+---
+
+## 9. GALLERY SECTION
+
+Grid or carousel of images:
+
+* learning moments
+* students
+* environment
+
+---
+
+## 10. FINAL CTA
+
+Headline:
+"O próximo passo da sua vida profissional começa aqui"
+
+CTA:
+"Quero começar agora"
+
+---
+
+## 11. FOOTER
+
+* institutional info
+* contact
+* legal info
+* location
+
+---
+
+# 🧠 UX RULES
+
+* clarity first
+* beginner-friendly
+* strong hierarchy
+* no cognitive overload
+
+---
+
+# 🚫 DO NOT
+
+* do not use excessive colors
+* do not make it look like a startup SaaS
+* do not overuse animations
+* do not clutter layout
+
+---
+
+# OUTPUT
+
+Deliver:
+
+1. Design system (colors, spacing, typography)
+2. Component library
+3. Full landing page UI
+4. Real content (adapted and written)
+5. Motion system applied
+
+Everything must feel:
+
+* modern
+* institutional
+* trustworthy
+* conversion-focused
